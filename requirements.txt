@@ -1,0 +1,13 @@
+streamlit
+openai
+python-dotenv
+stripe
+bcrypt
+python-docx
+itsdangerous
+streamlit
+bcrypt
+stripe
+itsdangerous
+python-docx
+openai
